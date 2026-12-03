@@ -262,7 +262,7 @@ PAGES.append(dict(
     payroll=("Payroll in Uzbekistan", "Payroll services in Uzbekistan", "Monthly payroll for your team in Uzbekistan – as part of Employer of Record or as a separate service for companies with their own local entity.", [
         "Payroll in Uzbekistan has its own rules: salaries are paid in sum, the employer withholds personal income tax, pays social tax and files reports to the tax authorities on a fixed schedule. A mistake means penalties and unhappy employees.",
         "As your Employer of Record we run the full payroll cycle: you approve the amounts, we calculate, pay and report. You receive one simple monthly invoice instead of dealing with local accounting.",
-        "<strong>Payroll as a separate service.</strong> If you already have a legal entity in Uzbekistan, we can take over payroll only: your staff stay employed by your company, and every month we calculate salaries and taxes, prepare the payments and file the reports. Payroll is also included in our Employer of Record and <a href=\"/outstaffing-en.html\">outstaffing</a> services.",
+        "<strong>Payroll as a separate service.</strong> If you already have a legal entity in Uzbekistan, we can take over payroll only: your staff stay employed by your company, and every month we calculate salaries and taxes, prepare the payments and file the reports – see <a href=\"/payroll-services-uzbekistan.html\">payroll services in Uzbekistan</a>. Payroll is also included in our Employer of Record and <a href=\"/outstaffing-en.html\">outstaffing</a> services.",
     ], "Every month we", [
         "Calculate gross and net salaries, bonuses and allowances",
         "Withhold personal income tax and pay social tax",
@@ -333,7 +333,7 @@ PAGES.append(dict(
         ("Which Employer of Record should I use to hire in Uzbekistan?", "Choose a provider that is itself the legal employer in Uzbekistan rather than a reseller of a local partner, that can recruit the people for you, pays salaries on time and supports employees in Russian or Uzbek. Human and Capital is a Tashkent-based team that recruits, employs and runs payroll under one contract. See the <a href=\"#lp-guide\">checklist of questions to ask an EOR provider</a>."),
         ("How much does it cost to employ someone in Uzbekistan?", "The employer’s cost is the gross salary plus 12% employer social tax, plus the EOR service fee. The 12% personal income tax is withheld from the gross salary, so it is not an extra cost. Salaries vary a lot by role: see our <a href=\"/articles/it-salaries-in-uzbekistan-autumn-2026-311121e8\">IT salaries in Uzbekistan</a> review and <a href=\"/articles/hiring-in-uzbekistan-what-a-support-agent-costs-in-2026-375b57d2\">what a support agent costs</a>. We prepare a cost estimate for your roles within one business day."),
         ("How do I pay employees in Uzbekistan from abroad?", "With an Employer of Record you do not pay employees directly. You pay one monthly invoice, and we pay the salaries in sum, withhold income tax, pay social tax and file the reports. If you already have your own entity in Uzbekistan, we can run payroll for it as a separate service."),
-        ("Do you provide payroll services in Uzbekistan?", "Yes. Payroll is available as a separate service for companies with their own legal entity in Uzbekistan, and it is also included in our Employer of Record and outstaffing services. Every month we calculate salaries, withhold and pay taxes, handle salary payments and file reports."),
+        ("Do you provide payroll services in Uzbekistan?", "Yes. Payroll is available as a <a href=\"/payroll-services-uzbekistan.html\">separate service</a> for companies with their own legal entity in Uzbekistan, and it is also included in our Employer of Record and outstaffing services. Every month we calculate salaries, withhold and pay taxes, handle salary payments and file reports."),
         ("What does payroll in Uzbekistan include?", "Calculation of gross and net salaries, bonuses and allowances, withholding of personal income tax and payment of social tax, salary payments to employees, payslips, tax and statistical reporting, leave and sick leave tracking and the final settlement on termination."),
         ("Do I need a legal entity in Uzbekistan to hire employees?", "No. With an Employer of Record we are the legal employer. Your employees get official contracts under Uzbek labour law, and you manage their work without registering a company in Uzbekistan."),
         ("Is using an EOR legal in Uzbekistan?", "Yes. The employees are officially employed by our company in Uzbekistan, with payroll, taxes and reporting handled in line with local law."),
@@ -347,10 +347,126 @@ PAGES.append(dict(
         ("/hr-services-uzbekistan.html", "HR services in Uzbekistan", "Recruitment, outstaffing and HR consulting in one place"),
         (A + "hiring-in-uzbekistan-d0f28979", "Hiring in Uzbekistan", "A practical guide for foreign companies"),
         (A + "it-salaries-in-uzbekistan-autumn-2026-311121e8", "IT salaries in Uzbekistan", "Salary expectations for 10 IT roles, autumn 2026"),
+        ("/payroll-services-uzbekistan.html", "Payroll services in Uzbekistan", "Monthly payroll for companies with their own entity"),
         ("/outstaffing-en.html", "Outstaffing in Uzbekistan", "Legal employment, payroll and reporting"),
         ("/executive-search-en.html", "Executive search in Uzbekistan", "Direct search for C-level and senior managers"),
     ]),
     options=["Employer of Record", "Payroll", "Outstaffing", "Recruitment", "Executive search", "Mass recruitment", "HR consulting"],
+))
+
+# ---------------------------------------------------------------- Payroll services (EN only)
+# Под запросы «payroll services/company uzbekistan», «payroll firm», «how to pay employees in uzbekistan» (GSC, 12.2026):
+# Google отдавал их русской главной (поз. 3, 0 кликов). RU/UZ-версий нет: русский и узбекский payroll – раздел на
+# employer-of-record(-uz).html, туда же ведёт языковое меню. Ставки – только подтверждённые (как на EOR), цен нет.
+PAYROLL_EN = "payroll-services-uzbekistan.html"
+PAGES.append(dict(
+    file=PAYROLL_EN, shell="consulting-en.html", lang="en", locale="en_US", alt={"en": PAYROLL_EN},
+    nav={"ru": "employer-of-record.html", "en": PAYROLL_EN, "uz": "employer-of-record-uz.html"},
+    home=("Home", SITE + "/index-en.html"), parent=("HR services in Uzbekistan", SITE + "/hr-services-uzbekistan.html"),
+    title="Payroll Services in Uzbekistan – Outsourced Payroll",
+    short="Payroll services in Uzbekistan – Human and Capital",
+    desc="Outsourced payroll services in Uzbekistan: salary calculation, 12% income tax and social tax, payslips, payments in UZS and tax reporting – for companies with their own entity, or with no entity through Employer of Record.",
+    service="Payroll services in Uzbekistan",
+    eyebrow="Payroll · Uzbekistan",
+    h1='Payroll services in <span class="accent">Uzbekistan</span>',
+    lead="We run monthly payroll for your team in Uzbekistan: salaries, taxes, payslips and reports. You approve the amounts – we calculate, pay and file on time.",
+    cta=("Get a payroll quote", "How it works", "#lp-process"),
+    stats=[("12%", "income tax and 12% social tax calculated and filed for you"), ("1", "monthly report and invoice"), ("0", "local accountants to hire")],
+    marquee=["Payroll Uzbekistan", "Salary calculation", "Income tax", "Social tax", "Payslips", "Tax reporting", "Employer of Record"],
+    intro=("Payroll outsourcing", "Payroll in Uzbekistan without an in-house accountant", [
+        "<strong>Payroll in Uzbekistan</strong> has its own rules: salaries are paid in sum, the employer withholds 12% personal income tax from the gross salary, pays 12% social tax on top and files reports to the tax authorities on a fixed schedule. Late or wrong filings mean penalties and unhappy employees.",
+        "Human and Capital takes payroll off your hands. If your company already has a legal entity in Uzbekistan, your staff stay employed by you, and every month we calculate salaries and taxes, prepare the payments, issue payslips and file the reports.",
+        "If you have no entity in Uzbekistan, payroll comes as part of our <a href=\"/employer-of-record-uzbekistan.html\">Employer of Record</a> service: we become the legal employer, pay salaries from our account and send you one monthly invoice. For the wider picture, read our guide <a href=\"" + A + "hiring-in-uzbekistan-d0f28979\">Hiring in Uzbekistan</a>.",
+    ]),
+    svc=("Two ways to work with us", "Payroll for every setup", "Choose the model that fits how your company is set up in Uzbekistan.", [
+        ("01 / PAYROLL ONLY", "You have a local entity", "Your employees stay on your payroll; we run the calculations and reporting.",
+         ["Monthly salary and tax calculation", "Payment files prepared from your account", "Payslips for every employee", "Tax and statistical reports", "Leave, sick leave and overtime tracking"]),
+        ("02 / EMPLOYER OF RECORD", "You have no local entity", "We employ your people and pay them from our account.",
+         ["Uzbek employment contracts", "Salaries paid by us in UZS", "Taxes withheld and paid", "One monthly invoice to you", "Recruitment included if you need it"]),
+        ("03 / HR ADMINISTRATION", "Records and compliance", "The paperwork around payroll, handled together with it.",
+         ["Employment records and orders", "Hiring and termination documents", "Final settlement on termination", "Attendance records", "Answers to employees’ payroll questions"]),
+    ]),
+    payroll=("The monthly cycle", "What happens every month", "A clear routine: you approve the inputs, we deliver payroll and reports.", [
+        "At the start of the month you send us the changes: new hires, leavers, bonuses, unpaid leave. We check the attendance data and calculate every salary from gross to net.",
+        "You approve the payroll summary. Under payroll-only service we prepare the payment files for your bank; under Employer of Record we pay the salaries ourselves. Employees receive payslips, and we file the reports on time.",
+        "<strong>Paying employees in Uzbekistan from abroad?</strong> With Employer of Record you do not pay employees directly: you pay one invoice, and we pay salaries in sum and handle the taxes.",
+    ], "Every month we", [
+        "Calculate gross and net salaries, bonuses and allowances",
+        "Withhold 12% personal income tax and calculate 12% social tax",
+        "Prepare salary payments – or pay them ourselves under EOR",
+        "Issue payslips to every employee",
+        "File tax and statistical reports",
+        "Track leave, sick leave, overtime and attendance",
+        "Calculate the final settlement on termination",
+    ]),
+    compare=("Payroll options", "In-house accountant vs payroll outsourcing vs EOR", ["", "In-house accountant", "Payroll outsourcing", "Employer of Record"], [
+        ("Local legal entity", "Required", "Required", "Not needed"),
+        ("Who employs the staff", "Your company", "Your company", "Human and Capital"),
+        ("Salary and tax calculation", "Your accountant", "Handled by us", "Handled by us"),
+        ("Who pays the salaries", "Your company", "Your company, from files we prepare", "Human and Capital"),
+        ("Tax reporting", "Your accountant", "Handled by us", "Handled by us"),
+        ("Cover for holidays and turnover", "On you", "Built in", "Built in"),
+        ("Best for", "Large teams with a finance department", "Companies with an entity and a small team", "Foreign companies without an entity"),
+    ]),
+    who=("Who it's for", "Companies with staff in Uzbekistan", "Typical requests", [
+        "A foreign company with a small office in Tashkent and no accountant of its own",
+        "A business that wants payroll and HR records off its managers’ desks",
+        "A company hiring its first employees in Uzbekistan without an entity",
+        "An employer moving from contractors to official employment",
+        "A team that needs payroll questions answered in English",
+    ], "Who we pay", ["Office staff", "Remote employees", "IT specialists", "Contact centre teams", "Sales teams", "Managers", "Part-time staff", "and more"]),
+    guide=("Payroll basics", "Payroll rules in Uzbekistan to know",
+           "The basics behind every payslip – and what we check before the first payroll.", [
+        ("Taxes and payments", [
+            "Salaries are paid in Uzbek sum (UZS)",
+            "Personal income tax of 12% is withheld from the gross salary by the employer",
+            "Employer social tax of 12% is paid on top of the gross salary",
+            "Payroll taxes and reports are filed with the tax authorities on a fixed schedule",
+        ]),
+        ("Working time and leave", [
+            "A standard working week of up to 40 hours",
+            "At least 21 calendar days of paid annual leave",
+            "A probation period of up to 3 months",
+            "At least 2 months’ notice in case of redundancy",
+        ]),
+    ], "General overview as of December 2026, not legal or tax advice. Rates depend on the employee and the employer’s regime (for example, IT Park residents have preferential rates). We confirm the details for your company before the first payroll."),
+    process=("How it works", "From the first call to the first payroll", "Payroll usually starts from the next payroll month after we receive the data.", [
+        ("Scope", "We agree on headcount, pay structure, bonuses and the reports you need."),
+        ("Contract", "One service agreement with clear deadlines and responsibilities."),
+        ("Data transfer", "We collect employee data, contracts and current salary details."),
+        ("Check", "We review past calculations and flag anything that needs fixing."),
+        ("First payroll", "We calculate the month, you approve, salaries are paid."),
+        ("Reporting", "Payslips go to employees, reports go to the tax authorities."),
+        ("Monthly routine", "Every month: your changes in, payroll and reports out."),
+        ("Support", "One account manager for payroll and HR questions."),
+    ]),
+    why=("Why Human and Capital", "A local partner for payroll and HR", [
+        ("Local expertise", "A Tashkent-based team that works with Uzbek labour law and payroll every day."),
+        ("Payroll and HR in one place", "Payroll, employment records and recruitment from one partner."),
+        ("English-speaking support", "Questions and reports in English, Russian or Uzbek."),
+        ("Flexible model", "Start with payroll only, or move staff to Employer of Record if you close your entity."),
+        ("Confidentiality", "Every engagement is covered by an NDA; salary data stays protected."),
+        ("Room to grow", "When you need new people, our recruiters find them."),
+    ]),
+    reviews=("Client reviews", "What clients say", "index-en.html"),
+    faq=("FAQ", "Payroll services in Uzbekistan: FAQ", [
+        ("What does payroll in Uzbekistan include?", "Calculation of gross and net salaries, bonuses and allowances, withholding of personal income tax and calculation of social tax, salary payments, payslips, tax and statistical reporting, leave and sick leave tracking and the final settlement on termination."),
+        ("Do I need a legal entity in Uzbekistan to use your payroll service?", "For payroll only, yes: your company stays the employer and we run payroll for it. Without an entity, use our <a href=\"/employer-of-record-uzbekistan.html\">Employer of Record</a> service: we become the legal employer and payroll is included."),
+        ("How do I pay employees in Uzbekistan from abroad?", "Through an Employer of Record. You pay one monthly invoice, and we pay the salaries in sum, withhold income tax, pay social tax and file the reports."),
+        ("What taxes does an employer pay on salaries in Uzbekistan?", "The employer withholds 12% personal income tax from the gross salary and pays 12% social tax on top of it. Some regimes, such as IT Park residency, have preferential rates; we check which rules apply to your company."),
+        ("In which currency are salaries paid?", "Salaries in Uzbekistan are paid in Uzbek sum (UZS)."),
+        ("How long does it take to start?", "Payroll usually starts from the next payroll month after we receive employee data, contracts and past records. We agree on the start date in the contract."),
+        ("Can you take over payroll from our current accountant?", "Yes. We collect the current data, review past calculations and take over from the next payroll month."),
+        ("How much do payroll services cost?", "The cost depends on the number of employees and the scope of services. Send us a request and we will prepare a proposal within one business day."),
+    ]),
+    read=("Further reading", "Related pages", [
+        ("/employer-of-record-uzbekistan.html", "Employer of Record in Uzbekistan", "Hire without opening a local entity"),
+        ("/hr-services-uzbekistan.html", "HR services in Uzbekistan", "Recruitment, outstaffing and HR consulting in one place"),
+        (A + "hiring-in-uzbekistan-d0f28979", "Hiring in Uzbekistan", "A practical guide for foreign companies"),
+        (A + "it-salaries-in-uzbekistan-autumn-2026-311121e8", "IT salaries in Uzbekistan", "Salary expectations for 10 IT roles, autumn 2026"),
+        ("/outstaffing-en.html", "Outstaffing in Uzbekistan", "Legal employment, payroll and reporting"),
+    ]),
+    options=["Payroll", "Employer of Record", "Outstaffing", "Recruitment", "Executive search", "HR consulting"],
 ))
 
 # RU/UZ-версии Employer of Record и HR-услуг (EN-версия HR-услуг – tools/build_hr_services.py)
@@ -547,7 +663,8 @@ def build(d):
     # ---------- nav: языковое меню ведёт на версии этой страницы ----------
     nav = src[src.index('<nav id="nav">'):src.index("</nav>") + len("</nav>")]
     base = d["shell"].replace(".html", "").replace("-en", "").replace("-uz", "")
-    targets = d["alt"] or {"ru": "index.html", "en": d["file"], "uz": "index-uz.html"}
+    # nav – куда ведёт языковое меню, если у страницы нет полной тройки языковых версий (payroll: только EN)
+    targets = d.get("nav") or d["alt"] or {"ru": "index.html", "en": d["file"], "uz": "index-uz.html"}
     for hl, code in (("ru", "RU"), ("en", "ENG"), ("uz", "UZB")):
         shell_name = {"ru": base + ".html", "en": base + "-en.html", "uz": base + "-uz.html"}[hl]
         old = f'<a href="{shell_name}" data-lang="{code}">'

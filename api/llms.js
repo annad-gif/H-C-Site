@@ -135,6 +135,9 @@ function build(lang, materials) {
 
   out.push("## " + t.services, "");
   for (const k of ["hr", "rec", "exec", "out", "eor", "cons"]) out.push(link(t.names[k], page(k), t.svc[k]));
+  // payroll – отдельная страница только на английском
+  if (lang === "en") out.push(link("Payroll services in Uzbekistan", pageUrl("payroll-services-uzbekistan.html"),
+    "outsourced monthly payroll for companies with their own entity in Uzbekistan: salary and tax calculation, payslips, payments in UZS, tax reporting"));
   out.push("");
 
   const mine = (materials || []).filter(m => m.lang === lang && m.cat !== "news");

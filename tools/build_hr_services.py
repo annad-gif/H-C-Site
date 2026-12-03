@@ -69,7 +69,8 @@ ld = {
                 "itemListElement": [
                     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Recruitment and executive search", "url": "https://humancapital.uz/recruitment-en.html"}},
                     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Outstaffing", "url": "https://humancapital.uz/outstaffing-en.html"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Employer of Record and payroll", "url": "https://humancapital.uz/employer-of-record-uzbekistan.html"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Employer of Record", "url": "https://humancapital.uz/employer-of-record-uzbekistan.html"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Payroll services", "url": "https://humancapital.uz/payroll-services-uzbekistan.html"}},
                     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "HR consulting", "url": "https://humancapital.uz/consulting-en.html"}},
                 ],
             },
@@ -340,7 +341,7 @@ main = f"""
           <li>Multilingual teams for BPO, contact centres and support</li>
           <li>IT Park residency benefits</li>
           <li><span><a href="employer-of-record-uzbekistan.html">Employer of Record</a> for foreign companies</span></li>
-          <li><span><a href="employer-of-record-uzbekistan.html#lp-payroll">Payroll services</a> for companies with a local entity</span></li>
+          <li><span><a href="payroll-services-uzbekistan.html">Payroll services</a> for companies with a local entity</span></li>
         </ul>
         <a href="outstaffing-en.html" class="hrs-more">Outstaffing details {ARROW}</a>
       </article>

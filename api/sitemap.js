@@ -3,7 +3,7 @@
 
 const { SITE, articlePath, loadMaterials, vacancyPath, loadVacancies, PAGES, pageUrl, esc } = require("./_lib");
 
-const LASTMOD_PAGES = "2026-11-05"; // обновлять при заметных правках страниц
+const LASTMOD_PAGES = "2026-12-03"; // обновлять при заметных правках страниц
 
 // [RU, EN, UZ] – английские адреса исторические, их не меняем
 const TRIOS = [
@@ -11,6 +11,9 @@ const TRIOS = [
   [["employer-of-record.html", "employer-of-record-uzbekistan.html", "employer-of-record-uz.html"], "0.9"],
   [["privacy.html", "privacy-en.html", "privacy-uz.html"], "0.2"],
 ];
+
+// страницы только на английском (без RU/UZ-версий): hreflang en + x-default на себя
+const EN_ONLY = [["payroll-services-uzbekistan.html", "0.9"]];
 
 // x-default – английская версия (её видят иностранцы с языком браузера не ru/en/uz), кроме страниц для соискателей
 // и читателей, где по умолчанию остаётся русская; так же размечены сами страницы
@@ -60,6 +63,12 @@ module.exports = async function handler(req, res) {
       out.push('    <xhtml:link rel="alternate" hreflang="x-default" href="' + xDefault(names) + '"/>',
         "    <priority>" + prio + "</priority>", "  </url>");
     }
+  }
+  for (const [n, prio] of EN_ONLY) {
+    out.push("  <url>", "    <loc>" + pageUrl(n) + "</loc>", "    <lastmod>" + LASTMOD_PAGES + "</lastmod>",
+      '    <xhtml:link rel="alternate" hreflang="en" href="' + pageUrl(n) + '"/>',
+      '    <xhtml:link rel="alternate" hreflang="x-default" href="' + pageUrl(n) + '"/>',
+      "    <priority>" + prio + "</priority>", "  </url>");
   }
   out.push("</urlset>", "");
   res.statusCode = 200;
