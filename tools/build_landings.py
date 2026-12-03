@@ -250,7 +250,7 @@ PAGES.append(dict(
     intro=("What an Employer of Record is", "Your legal employer in Uzbekistan", [
         "An <strong>Employer of Record (EOR)</strong> is a company that legally employs people on behalf of another business. Human and Capital becomes the official employer of your team members in Uzbekistan: we sign employment contracts under Uzbek labour law, run payroll, pay taxes and keep HR records. The employees work full-time on your tasks, under your management.",
         "For a foreign company this is the fastest way to start hiring in Uzbekistan. Setting up a local legal entity takes months, an accountant, a lawyer and a payroll provider. With an EOR you get one partner, one contract and one invoice – and you can have an employee at work in a few weeks.",
-        "Unlike most EOR platforms, we are a <strong>Tashkent-based recruitment agency</strong>: we also find the people. Recruitment, employment and day-to-day HR support come from one local team. Read more in our guide <a href=\"" + A + "hiring-in-uzbekistan-d0f28979\">Hiring in Uzbekistan</a>.",
+        "Unlike most EOR platforms, we are a <strong>Tashkent-based recruitment agency</strong>: we also find the people. Recruitment, employment and day-to-day HR support come from one local team. Read more in our guide <a href=\"" + A + "hiring-in-uzbekistan-d0f28979\">Hiring in Uzbekistan</a>. Already have a legal entity in Uzbekistan and want staff off your own payroll? See <a href=\"/outstaffing-en.html\">outstaffing</a>.",
     ]),
     svc=("What's included", "Recruitment, employment and compliance", "Every part of employing a team in Uzbekistan – handled by one partner.", [
         ("01 / RECRUITMENT", "We find your people", "Search and selection by our own recruiters, built into the service.",
@@ -260,7 +260,7 @@ PAGES.append(dict(
         ("03 / COMPLIANCE &amp; HR", "We keep it compliant", "HR administration and reporting so you never deal with local bureaucracy.",
          ["Labour law compliance", "HR documentation and records", "Monthly reporting", "Attendance and performance monitoring", "NDA and data confidentiality"]),
     ]),
-    payroll=("Payroll in Uzbekistan", "Payroll services in Uzbekistan", "Monthly payroll for your team in Uzbekistan – as part of Employer of Record or as a separate service for companies with their own local entity.", [
+    payroll=("Payroll", "Payroll included in Employer of Record", "Monthly payroll for your team in Uzbekistan comes with Employer of Record. Companies with their own local entity can order payroll as a separate service.", [
         "Payroll in Uzbekistan has its own rules: salaries are paid in sum, the employer withholds personal income tax, pays social tax and files reports to the tax authorities on a fixed schedule. A mistake means penalties and unhappy employees.",
         "As your Employer of Record we run the full payroll cycle: you approve the amounts, we calculate, pay and report. You receive one simple monthly invoice instead of dealing with local accounting.",
         "<strong>Payroll as a separate service.</strong> If you already have a legal entity in Uzbekistan, we can take over payroll only: your staff stay employed by your company, and every month we calculate salaries and taxes, prepare the payments and file the reports – see <a href=\"/payroll-services-uzbekistan.html\">payroll services in Uzbekistan</a>. Payroll is also included in our Employer of Record and <a href=\"/outstaffing-en.html\">outstaffing</a> services.",
