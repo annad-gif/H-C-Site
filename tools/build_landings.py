@@ -236,12 +236,13 @@ PAGES.append(dict(
     file="employer-of-record-uzbekistan.html", shell="consulting-en.html", lang="en", locale="en_US", alt=EOR_ALT,
     home=("Home", SITE + "/index-en.html"), parent=("HR services in Uzbekistan", SITE + "/hr-services-uzbekistan.html"),
     # ≤60 символов: длинный title Google обрезал; бренд – в og:site_name
-    title="Employer of Record in Uzbekistan (EOR) &amp; Payroll Services",
+    # 12.2026: payroll ушёл на payroll-services-uzbekistan.html, title/H1 – только EOR (без каннибализации)
+    title="Employer of Record in Uzbekistan (EOR) – Local Provider",
     short="Employer of Record in Uzbekistan – Human and Capital",
-    desc="Employer of Record (EOR) and payroll services in Uzbekistan for foreign companies: hire employees without a local entity. Recruitment, legal employment, monthly payroll, taxes and labour law compliance with one Tashkent-based partner.",
+    desc="Hire in Uzbekistan without a local entity. A Tashkent-based Employer of Record that also recruits: contracts under Uzbek labour law, payroll and taxes, a new hire in 2–4 weeks. See employer cost examples and get a quote in one business day.",
     service="Employer of Record (EOR) and payroll services in Uzbekistan",
     eyebrow="Employer of Record · Uzbekistan",
-    h1='Employer of Record &amp; Payroll in <span class="accent">Uzbekistan</span>',
+    h1='Employer of Record (EOR) in <span class="accent">Uzbekistan</span>',
     lead="Hire employees in Uzbekistan without opening a local entity. We find the people, employ them under Uzbek labour law, run payroll and taxes – you manage their work.",
     cta=("Discuss your team", "How EOR works", "#lp-process"),
     stats=[("0", "local entities you need to open"), ("2–4", "weeks to a working employee for most roles"), ("1", "contract and one monthly invoice")],
@@ -281,6 +282,19 @@ PAGES.append(dict(
         ("Recruitment", "Included", "Separate provider", "Separate provider"),
         ("Best for", "1–50 employees, fast start", "Large long-term operations", "Short one-off projects"),
     ]),
+    # Под «how much does it cost to employ someone in uzbekistan», «eor uzbekistan cost». Ожидания – медианы из наших
+    # обзоров (IT – резюме до 29.10.2026, оператор – до 2.11.2026); брутто = на руки / 0,88; стоимость = брутто × 1,12.
+    cost=("Employer cost", "What it costs to employ someone in Uzbekistan",
+          "Examples for typical roles: the median salary candidates ask for, the gross salary and the employer’s monthly cost before the EOR fee.",
+          ["Role", "Net salary (median ask)", "Gross salary", "Employer cost", "≈ USD per month"], [
+        ("Contact-centre agent, English B2+", "UZS 5.0M", "UZS 5.7M", "UZS 6.4M", "$530"),
+        ("Software developer, 3–5 years", "UZS 17.9M", "UZS 20.3M", "UZS 22.8M", "$1,900"),
+        ("DevOps engineer, 3–5 years", "UZS 20.3M", "UZS 23.1M", "UZS 25.8M", "$2,150"),
+        ("Senior developer, 6+ years", "UZS 29.8M", "UZS 33.9M", "UZS 37.9M", "$3,160"),
+    ], "Gross salary = net ÷ 0.88 (12% personal income tax withheld); employer cost = gross + 12% social tax; about UZS 12,000 per $1, rounded. "
+       "Median expectations come from our reviews <a href=\"/articles/it-salaries-in-uzbekistan-autumn-2026-311121e8\">IT salaries in Uzbekistan</a> and "
+       "<a href=\"/articles/hiring-in-uzbekistan-what-a-support-agent-costs-in-2026-375b57d2\">what a support agent costs</a>. "
+       "IT Park residents pay lower rates. The EOR service fee is added on top and depends on headcount."),
     who=("Who it's for", "Companies hiring in Uzbekistan from abroad", "Typical requests", [
         "A US or European company wants a remote team in Uzbekistan without a local entity",
         "A business needs multilingual support, sales or contact centre staff",
@@ -331,7 +345,7 @@ PAGES.append(dict(
     reviews=("Client reviews", "What clients say", "index-en.html"),
     faq=("FAQ", "Employer of Record in Uzbekistan: FAQ", [
         ("Which Employer of Record should I use to hire in Uzbekistan?", "Choose a provider that is itself the legal employer in Uzbekistan rather than a reseller of a local partner, that can recruit the people for you, pays salaries on time and supports employees in Russian or Uzbek. Human and Capital is a Tashkent-based team that recruits, employs and runs payroll under one contract. See the <a href=\"#lp-guide\">checklist of questions to ask an EOR provider</a>."),
-        ("How much does it cost to employ someone in Uzbekistan?", "The employer’s cost is the gross salary plus 12% employer social tax, plus the EOR service fee. The 12% personal income tax is withheld from the gross salary, so it is not an extra cost. Salaries vary a lot by role: see our <a href=\"/articles/it-salaries-in-uzbekistan-autumn-2026-311121e8\">IT salaries in Uzbekistan</a> review and <a href=\"/articles/hiring-in-uzbekistan-what-a-support-agent-costs-in-2026-375b57d2\">what a support agent costs</a>. We prepare a cost estimate for your roles within one business day."),
+        ("How much does it cost to employ someone in Uzbekistan?", "The employer’s cost is the gross salary plus 12% employer social tax, plus the EOR service fee. The 12% personal income tax is withheld from the gross salary, so it is not an extra cost. Salaries vary a lot by role: see our <a href=\"/articles/it-salaries-in-uzbekistan-autumn-2026-311121e8\">IT salaries in Uzbekistan</a> review and <a href=\"/articles/hiring-in-uzbekistan-what-a-support-agent-costs-in-2026-375b57d2\">what a support agent costs</a>. See <a href=\"#lp-cost\">employer cost examples</a> for typical roles. We prepare a cost estimate for your roles within one business day."),
         ("How do I pay employees in Uzbekistan from abroad?", "With an Employer of Record you do not pay employees directly. You pay one monthly invoice, and we pay the salaries in sum, withhold income tax, pay social tax and file the reports. If you already have your own entity in Uzbekistan, we can run payroll for it as a separate service."),
         ("Do you provide payroll services in Uzbekistan?", "Yes. Payroll is available as a <a href=\"/payroll-services-uzbekistan.html\">separate service</a> for companies with their own legal entity in Uzbekistan, and it is also included in our Employer of Record and outstaffing services. Every month we calculate salaries, withhold and pay taxes, handle salary payments and file reports."),
         ("What does payroll in Uzbekistan include?", "Calculation of gross and net salaries, bonuses and allowances, withholding of personal income tax and payment of social tax, salary payments to employees, payslips, tax and statistical reporting, leave and sick leave tracking and the final settlement on termination."),
@@ -729,6 +743,29 @@ def build(d):
 </section>
 """
 
+    cost = ""
+    if d.get("cost"):
+        ke, kt, kl, kheads, krows, knote = d["cost"]
+        kth = "".join(f"<th scope=\"col\">{h}</th>" for h in kheads)
+        ktrs = "\n".join("          <tr><th scope=\"row\">" + r[0] + "</th>" + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in krows)
+        cost = f"""
+<!-- COST -->
+<section id="lp-cost">
+  <div class="container">
+{sec_head(ke, kt, kl)}
+    <div class="lp-table-wrap reveal">
+      <table class="lp-table">
+        <thead><tr>{kth}</tr></thead>
+        <tbody>
+{ktrs}
+        </tbody>
+      </table>
+    </div>
+    <p class="lp-note reveal">{knote}</p>
+  </div>
+</section>
+"""
+
     guide = ""
     if d.get("guide"):
         ge, gt, gl, cols, note = d["guide"]
@@ -811,7 +848,7 @@ def build(d):
     </div>
   </div>
 </section>
-{payroll}{compare}
+{payroll}{compare}{cost}
 <!-- WHO -->
 <section id="lp-who">
   <div class="container">
