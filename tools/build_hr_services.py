@@ -12,8 +12,8 @@ URL = "https://humancapital.uz/hr-services-uzbekistan.html"
 # ≤60 символов: длинный title Google обрезал; бренд – в og:site_name
 TITLE = "HR Services in Uzbekistan: Recruitment, EOR &amp; HR Consulting"
 SHORT_TITLE = "HR Services in Uzbekistan – Human and Capital"
-DESC = ("HR services in Uzbekistan for local and international companies: recruitment and executive search, "
-        "outstaffing with legal employment and payroll, HR consulting and HR audit. Tashkent-based team, 500+ positions filled.")
+DESC = ("HR services in Uzbekistan from a Tashkent-based team: recruitment and executive search, Employer of Record, "
+        "payroll and outstaffing, HR consulting and HR audit. Hiring cost data for Uzbekistan, 500+ positions filled, a quote in one business day.")
 
 # ---------- head ----------
 # в оболочке два <style>: первый – @font-face (шрифты с /fonts) и мелочи для телефона, второй – стили страницы (с :root)
@@ -29,8 +29,16 @@ faq = [
      "Yes. We work with local and international companies. International clients most often come to us for outstaffing and for building "
      "teams in Uzbekistan, including multilingual staff with verified English, German, Arabic, Turkish, Korean, French and other languages."),
     ("Can you legally employ staff in Uzbekistan for a foreign company?",
-     "Yes, this is what outstaffing is for. We take on the legal employment of specialists, payroll, compliance with Uzbek labour law and "
-     "timely reporting, while the employees work on your tasks. We operate within the IT Park preferential legal and tax regime."),
+     "Yes. Without a local entity, use our <a href=\"employer-of-record-uzbekistan.html\">Employer of Record</a> service: we become the legal employer, "
+     "run payroll, comply with Uzbek labour law and file reports, while the employees work on your tasks. Companies with their own entity can use "
+     "<a href=\"outstaffing-en.html\">outstaffing</a> or order <a href=\"payroll-services-uzbekistan.html\">payroll</a> as a separate service."),
+    ("What is HR outsourcing in Uzbekistan?",
+     "HR outsourcing means handing routine HR work to an external partner: recruitment, employment records, payroll, onboarding documents and "
+     "labour law compliance. We take any part of it – from a single hire to the full cycle of employing and paying a team in Uzbekistan."),
+    ("How much does it cost to employ someone in Uzbekistan?",
+     "The employer pays the gross salary plus 12% social tax; 12% income tax is withheld from the gross salary. For example, a support agent with "
+     "B2+ English asks about $415 a month net, and a software developer with 3–5 years of experience about UZS 17.9M (≈ $1,500). See "
+     "<a href=\"employer-of-record-uzbekistan.html#lp-cost\">employer cost examples</a> and our <a href=\"analytics-salaries-en.html\">salary calculator</a>."),
     ("How long does it take to fill a position?",
      "Timelines depend on the brief, the situation on the labour market and the conditions offered to the candidate. We agree on the "
      "timeline before the search starts and keep you updated at every stage."),
@@ -326,7 +334,6 @@ main = f"""
           <li><span><a href="executive-search-en.html">Executive search</a> and headhunting through direct approach</span></li>
           <li>IT recruitment</li>
           <li>Mass recruitment for retail, BPO and manufacturing</li>
-          <li>Hiring from our candidate database</li>
         </ul>
         <a href="recruitment-en.html" class="hrs-more">Recruitment details {ARROW}</a>
       </article>
@@ -358,6 +365,44 @@ main = f"""
         </ul>
         <a href="consulting-en.html" class="hrs-more">HR consulting details {ARROW}</a>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHICH SERVICE -->
+<section id="hrs-choose">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">Which service do you need</p>
+      <h2 class="sec-title">Choose by your situation</h2>
+      <p class="sec-lead">The right HR service depends on whether you have a legal entity in Uzbekistan and what you need done.</p>
+    </div>
+    <div class="hrs-why-grid">
+      <div class="hrs-why reveal"><h3>No local entity, need a team</h3><p><a href="employer-of-record-uzbekistan.html">Employer of Record</a>: we recruit, employ under Uzbek labour law and pay your people. One contract, one invoice.</p></div>
+      <div class="hrs-why reveal"><h3>Own entity, staff off your payroll</h3><p><a href="outstaffing-en.html">Outstaffing</a>: the people work for you, we handle employment, payroll and reporting.</p></div>
+      <div class="hrs-why reveal"><h3>Own entity, only payroll</h3><p><a href="payroll-services-uzbekistan.html">Payroll services</a>: monthly salary and tax calculation, payslips and reports for your staff.</p></div>
+      <div class="hrs-why reveal"><h3>Need to hire</h3><p><a href="recruitment-en.html">Recruitment</a> for specialists and mass hiring, <a href="executive-search-en.html">executive search</a> for senior and rare roles.</p></div>
+      <div class="hrs-why reveal"><h3>HR processes in disorder</h3><p><a href="consulting-en.html">HR consulting and HR audit</a>: documents, structure, assessment, onboarding and motivation.</p></div>
+      <div class="hrs-why reveal"><h3>Planning a budget</h3><p>Our <a href="analytics-en.html">salary reviews</a> and <a href="analytics-salaries-en.html">salary calculator</a> show what candidates in Uzbekistan ask for.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET IN NUMBERS -->
+<section id="hrs-market">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="sec-eyebrow">Hiring in Uzbekistan in numbers</p>
+      <h2 class="sec-title">What the labour market looks like</h2>
+      <p class="sec-lead">From our own reviews based on CVs and vacancies in Uzbekistan, autumn 2026. Net monthly amounts.</p>
+    </div>
+    <div class="hrs-why-grid">
+      <div class="hrs-why reveal"><h3>UZS 10M ≈ $840</h3><p>median expectation of an IT specialist; UZS 15.0M (≈ $1,260) at 3–5 years. <a href="/articles/it-salaries-in-uzbekistan-autumn-2026-311121e8">IT salaries in Uzbekistan</a></p></div>
+      <div class="hrs-why reveal"><h3>≈ $415</h3><p>a support agent with B2+ English asks net; about $450 a month for the employer through an IT Park resident. <a href="/articles/hiring-in-uzbekistan-what-a-support-agent-costs-in-2026-375b57d2">What a support agent costs</a></p></div>
+      <div class="hrs-why reveal"><h3>105,800</h3><p>CVs with B2+ English updated in a year, three quarters of them in Tashkent.</p></div>
+      <div class="hrs-why reveal"><h3>8 vs 37</h3><p>recent CVs per open vacancy for DevOps vs development – the scarcest and the widest IT roles. <a href="/articles/scarce-it-roles-in-uzbekistan-which-take-longest-to-fill-dc84de28">Scarce IT roles</a></p></div>
+      <div class="hrs-why reveal"><h3>≈ $3,000</h3><p>median of a finance director with 6+ years of experience. <a href="/articles/finance-salaries-in-uzbekistan-autumn-2026-5c4d34c3">Finance salaries</a></p></div>
+      <div class="hrs-why reveal"><h3>12% + 12%</h3><p>income tax withheld from the gross salary and social tax paid by the employer; IT Park residents pay lower rates.</p></div>
     </div>
   </div>
 </section>
@@ -460,6 +505,8 @@ tail = tail.replace(old_select, """<select id="service">
           <option>Executive search</option>
           <option>Mass recruitment</option>
           <option>Outstaffing</option>
+          <option>Employer of Record</option>
+          <option>Payroll</option>
           <option>HR consulting</option>
           <option>HR audit</option>
         </select>""")
