@@ -237,7 +237,8 @@ PAGES.append(dict(
     home=("Home", SITE + "/index-en.html"), parent=("HR services in Uzbekistan", SITE + "/hr-services-uzbekistan.html"),
     # ≤60 символов: длинный title Google обрезал; бренд – в og:site_name
     # 12.2026: payroll ушёл на payroll-services-uzbekistan.html, title/H1 – только EOR (без каннибализации)
-    title="Employer of Record in Uzbekistan (EOR) – Local Provider",
+    # 14.12.2026: вернули «Services» – после 03.12 страница выпала с 1-й страницы в США по «eor services uzbekistan»
+    title="Employer of Record (EOR) Services in Uzbekistan – Local Provider",
     short="Employer of Record in Uzbekistan – Human and Capital",
     desc="Hire in Uzbekistan without a local entity. A Tashkent-based Employer of Record that also recruits: contracts under Uzbek labour law, payroll and taxes, a new hire in 2–4 weeks. See employer cost examples and get a quote in one business day.",
     service="Employer of Record (EOR) and payroll services in Uzbekistan",
@@ -405,13 +406,13 @@ PAGES.append(dict(
         "You approve the payroll summary. Under payroll-only service we prepare the payment files for your bank; under Employer of Record we pay the salaries ourselves. Employees receive payslips, and we file the reports on time.",
         "<strong>Paying employees in Uzbekistan from abroad?</strong> With Employer of Record you do not pay employees directly: you pay one invoice, and we pay salaries in sum and handle the taxes.",
     ], "Every month we", [
-        "Calculate gross and net salaries, bonuses and allowances",
+        "Work out each employee’s gross-to-net pay, including bonuses and allowances",
         "Withhold 12% personal income tax and calculate 12% social tax",
         "Prepare salary payments – or pay them ourselves under EOR",
         "Issue payslips to every employee",
         "File tax and statistical reports",
         "Track leave, sick leave, overtime and attendance",
-        "Calculate the final settlement on termination",
+        "Prepare the final settlement when an employee leaves",
     ]),
     compare=("Payroll options", "In-house accountant vs payroll outsourcing vs EOR", ["", "In-house accountant", "Payroll outsourcing", "Employer of Record"], [
         ("Local legal entity", "Required", "Required", "Not needed"),
@@ -433,15 +434,15 @@ PAGES.append(dict(
            "The basics behind every payslip – and what we check before the first payroll.", [
         ("Taxes and payments", [
             "Salaries are paid in Uzbek sum (UZS)",
-            "Personal income tax of 12% is withheld from the gross salary by the employer",
-            "Employer social tax of 12% is paid on top of the gross salary",
+            "The employer withholds 12% personal income tax from each gross salary",
+            "On top of gross pay, the employer pays 12% social tax",
             "Payroll taxes and reports are filed with the tax authorities on a fixed schedule",
         ]),
         ("Working time and leave", [
-            "A standard working week of up to 40 hours",
-            "At least 21 calendar days of paid annual leave",
+            "Standard working time: no more than 40 hours a week",
+            "Paid annual leave: 21 calendar days or more",
             "A probation period of up to 3 months",
-            "At least 2 months’ notice in case of redundancy",
+            "Redundancy: notice of 2 months or more",
         ]),
     ], "General overview as of December 2026, not legal or tax advice. Rates depend on the employee and the employer’s regime (for example, IT Park residents have preferential rates). We confirm the details for your company before the first payroll."),
     process=("How it works", "From the first call to the first payroll", "Payroll usually starts from the next payroll month after we receive the data.", [
@@ -466,12 +467,12 @@ PAGES.append(dict(
     faq=("FAQ", "Payroll services in Uzbekistan: FAQ", [
         ("What does payroll in Uzbekistan include?", "Calculation of gross and net salaries, bonuses and allowances, withholding of personal income tax and calculation of social tax, salary payments, payslips, tax and statistical reporting, leave and sick leave tracking and the final settlement on termination."),
         ("Do I need a legal entity in Uzbekistan to use your payroll service?", "For payroll only, yes: your company stays the employer and we run payroll for it. Without an entity, use our <a href=\"/employer-of-record-uzbekistan.html\">Employer of Record</a> service: we become the legal employer and payroll is included."),
-        ("How do I pay employees in Uzbekistan from abroad?", "Through an Employer of Record. You pay one monthly invoice, and we pay the salaries in sum, withhold income tax, pay social tax and file the reports."),
+        ("How can a foreign company pay employees in Uzbekistan?", "Without a local entity, the usual route is an Employer of Record: we become the legal employer, pay salaries in sum, handle income tax, social tax and reporting, and you settle a single invoice each month."),
         ("What taxes does an employer pay on salaries in Uzbekistan?", "The employer withholds 12% personal income tax from the gross salary and pays 12% social tax on top of it. Some regimes, such as IT Park residency, have preferential rates; we check which rules apply to your company."),
         ("In which currency are salaries paid?", "Salaries in Uzbekistan are paid in Uzbek sum (UZS)."),
         ("How long does it take to start?", "Payroll usually starts from the next payroll month after we receive employee data, contracts and past records. We agree on the start date in the contract."),
         ("Can you take over payroll from our current accountant?", "Yes. We collect the current data, review past calculations and take over from the next payroll month."),
-        ("How much do payroll services cost?", "The cost depends on the number of employees and the scope of services. Send us a request and we will prepare a proposal within one business day."),
+        ("How much do payroll services cost?", "The cost depends on the number of employees and the scope of services. Tell us your headcount and what you need, and you will get a proposal within one business day."),
     ]),
     read=("Further reading", "Related pages", [
         ("/employer-of-record-uzbekistan.html", "Employer of Record in Uzbekistan", "Hire without opening a local entity"),
