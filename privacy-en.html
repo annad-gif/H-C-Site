@@ -49,6 +49,7 @@
   th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--grey-100);color:var(--grey-700)}
   th{font-weight:600;color:var(--black);background:var(--grey-50)}
   p b,li b{color:var(--black)}
+  .ck-btn{font:600 14px Inter,system-ui,sans-serif;color:var(--mustard-dim);background:none;border:1px solid var(--mustard);border-radius:8px;padding:4px 12px;cursor:pointer}
   @media (max-width:600px){table{font-size:13px}th,td{padding:8px 6px}}
 </style>
 </head>
@@ -146,10 +147,11 @@
   </table>
   <p>At your request we delete data earlier unless the law requires us to keep it.</p>
 
-  <h2>9. Cookies and website analytics</h2>
+  <h2 id="cookies">9. Cookies and website analytics</h2>
   <p>The website uses Google Analytics 4 and Yandex Metrica. They use cookies and similar technologies to count visits, see where visitors come from and how pages are used. Yandex Metrica’s Session Replay (Webvisor) is enabled: it records clicks, scrolling and cursor movement on the page. Campaign tags (utm) are stored in your browser until the end of the visit so we can tell where a request came from.</p>
   <p>The application pages use Cloudflare Turnstile to check that a form is sent by a person.</p>
-  <p>You can block or delete cookies in your browser settings; Google and Yandex also offer analytics opt-out tools. The website will keep working.</p>
+  <p>Visitors from the EU, the European Economic Area, the UK and Switzerland see a consent request: analytics counters are not loaded until you click “Accept”. Your choice is saved in the browser and applies to future visits.</p>
+  <p>You can change your choice here: <button type="button" class="ck-btn" onclick="window.hcCookieSettings&&window.hcCookieSettings()">Cookie settings</button>. You can also delete cookies in your browser settings. The website works without analytics.</p>
 
   <h2>10. Your rights</h2>
   <ul>

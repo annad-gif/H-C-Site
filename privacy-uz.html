@@ -49,6 +49,7 @@
   th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--grey-100);color:var(--grey-700)}
   th{font-weight:600;color:var(--black);background:var(--grey-50)}
   p b,li b{color:var(--black)}
+  .ck-btn{font:600 14px Inter,system-ui,sans-serif;color:var(--mustard-dim);background:none;border:1px solid var(--mustard);border-radius:8px;padding:4px 12px;cursor:pointer}
   @media (max-width:600px){table{font-size:13px}th,td{padding:8px 6px}}
 </style>
 </head>
@@ -146,10 +147,11 @@
   </table>
   <p>Agar qonun saqlashni talab qilmasa, so‘rovingiz bo‘yicha ma’lumotlarni ertaroq o‘chiramiz.</p>
 
-  <h2>9. Cookies va sayt analitikasi</h2>
+  <h2 id="cookies">9. Cookies va sayt analitikasi</h2>
   <p>Saytda Google Analytics 4 va Yandex Metrika ishlaydi. Ular tashriflarni hisoblash, tashrifchi qayerdan kelganini va sahifalardan qanday foydalanilishini ko‘rish uchun cookies va shunga o‘xshash texnologiyalardan foydalanadi. Yandex Metrikada Vebvizor yoqilgan: u sahifadagi bosishlar, aylantirish va kursor harakatini yozib oladi. Reklama kampaniyalari belgilari (utm) so‘rov qayerdan kelganini bilish uchun tashrif oxirigacha brauzerda saqlanadi.</p>
   <p>Ariza sahifalarida Cloudflare Turnstile ishlaydi – shaklni inson yuborayotganini tekshirish.</p>
-  <p>Cookies’ni brauzer sozlamalarida o‘chirib qo‘yish yoki o‘chirish mumkin; Google va Yandex ham analitikadan voz kechish vositalarini taklif qiladi. Bunda sayt ishlashda davom etadi.</p>
+  <p>Yevropa Ittifoqi, Yevropa iqtisodiy hududi, Buyuk Britaniya va Shveytsariyadan kelgan tashrifchilarga sayt rozilik so‘rovini ko‘rsatadi: «Qabul qilish» bosilmaguncha analitika hisoblagichlari yuklanmaydi. Tanlovingiz brauzerda saqlanadi va keyingi tashriflarga ham amal qiladi.</p>
+  <p>Tanlovni bu yerda o‘zgartirish mumkin: <button type="button" class="ck-btn" onclick="window.hcCookieSettings&&window.hcCookieSettings()">Cookies sozlamalari</button>. Cookies’ni brauzer sozlamalarida ham o‘chirish mumkin. Sayt analitikasiz ham ishlaydi.</p>
 
   <h2>10. Sizning huquqlaringiz</h2>
   <ul>
