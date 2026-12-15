@@ -33,7 +33,6 @@
   .eyebrow::before{content:'';width:20px;height:2px;background:var(--mustard)}
   h1{font-family:'Unbounded',sans-serif;font-weight:700;font-size:34px;line-height:1.15;letter-spacing:-.01em;margin-bottom:10px}
   .meta{color:var(--grey-500);font-size:13.5px;margin-bottom:8px}
-  .draft{background:rgba(198,154,46,.1);border:1px solid rgba(198,154,46,.3);border-radius:12px;padding:14px 18px;font-size:13.5px;color:var(--mustard-dim);margin:26px 0 36px}
   h2{font-family:'Unbounded',sans-serif;font-weight:600;font-size:19px;margin:34px 0 12px}
   p{margin:10px 0;font-size:15px;color:var(--grey-700)}
   ul{margin:10px 0 10px 22px}
@@ -46,6 +45,11 @@
   .langs{font-size:13px;color:var(--grey-500);margin:-18px 0 26px}
   .langs a{text-decoration:none}
   .langs a.cur{color:var(--black);font-weight:600}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+  th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--grey-100);color:var(--grey-700)}
+  th{font-weight:600;color:var(--black);background:var(--grey-50)}
+  p b,li b{color:var(--black)}
+  @media (max-width:600px){table{font-size:13px}th,td{padding:8px 6px}}
 </style>
 </head>
 <body>
@@ -54,49 +58,124 @@
   <span class="eyebrow">Huquqiy ma’lumot</span>
   <h1>Shaxsiy ma’lumotlarni<br/>qayta ishlash siyosati</h1>
   <p class="langs"><a href="privacy.html">RU</a> · <a href="privacy-en.html">EN</a> · <a href="privacy-uz.html" class="cur">UZ</a></p>
-  <p class="meta">Operator: «Human and Capital» MChJ · Toshkent sh., Farg‘ona yo‘li, 94 · anna.d@human-capital.org</p>
-  <p class="meta">Tahrir v1 · 2026</p>
+  <p class="meta">Operator: «HUMAN AND CAPITAL» MChJ · STIR 310 384 142 · Toshkent sh., Mirobod tumani, Farg‘ona yo‘li ko‘chasi, 94 · <a href="mailto:recruiting@human-capital.org">recruiting@human-capital.org</a></p>
+  <p class="meta">2-tahrir, 2026-yil 15-dekabr</p>
 
-  <div class="draft">⚠️ Hujjat loyihasi. E’lon qilishdan oldin matnni yurist bilan kelishing va operator rekvizitlarini (nomi, STIR, manzili) ta’sis hujjatlariga aniq moslashtiring.</div>
-
-  <h2>1. Umumiy qoidalar</h2>
-  <p>Ushbu Siyosat humancapital.uz sayti orqali o‘z ma’lumotlarini taqdim etadigan jismoniy shaxslarning (keyingi o‘rinlarda – «subyektlar») shaxsiy ma’lumotlarini qayta ishlash va himoya qilish tartibini belgilaydi hamda O‘zbekiston Respublikasining «Shaxsga doir ma’lumotlar to‘g‘risida»gi O‘RQ-547-son Qonuniga muvofiq ishlab chiqilgan.</p>
-  <p>Saytda ma’lumotlarni qoldirib va rozilik belgisini qo‘yib, subyekt ularni ushbu Siyosat shartlari asosida qayta ishlashga roziligini tasdiqlaydi.</p>
+  <h2>1. Ushbu siyosat nima haqida</h2>
+  <p>Human and Capital – kadrlar agentligi: biz mijoz kompaniyalar uchun xodimlar tanlaymiz. Ushbu siyosat nomzodlar, mijozlar va sayt tashrifchilarining qanday shaxsiy ma’lumotlarini olishimizni, nima uchun, kimga uzatishimizni, qancha saqlashimizni va siz ularni qanday boshqarishingiz mumkinligini tushuntiradi.</p>
+  <p>Siyosat O‘zbekiston Respublikasining «Shaxsga doir ma’lumotlar to‘g‘risida»gi O‘RQ-547-son Qonuni asosida tuzilgan. Agar siz Yevropa Ittifoqida bo‘lsangiz, ma’lumotlaringizni qayta ishlashga Yevropa Ittifoqining Ma’lumotlarni himoya qilish umumiy reglamenti (GDPR) ham qo‘llaniladi; siz uchun xususiyatlar 10-bo‘limda.</p>
+  <p>Siyosat humancapital.uz sayti, app.humancapital.uz ariza sahifalari, @hc_jobs_bot Telegram-boti hamda ish qidirish saytlaridan olinadigan ma’lumotlarga taalluqli.</p>
 
   <h2>2. Qanday ma’lumotlarni qayta ishlaymiz</h2>
+  <p><b>Nomzodlar:</b></p>
   <ul>
-    <li>vakansiyaga ariza topshirganda: ism, telefon, email, shahar, tajriba va ko‘nikmalar haqidagi ma’lumotlar, rezyume fayli;</li>
-    <li>so‘rov yuborganda: ism, telefon, email, kompaniya nomi, murojaat matni;</li>
-    <li>texnik ma’lumotlar: yuborilgan sahifa, interfeys tili, murojaat sanasi va vaqti.</li>
+    <li>ism, telefon, email, shahar, fuqarolik, yosh yoki tug‘ilgan sana;</li>
+    <li>rezyume va undagi barcha ma’lumotlar: ish tajribasi, ta’lim, tillar, ko‘nikmalar, ish haqi bo‘yicha kutilmalar, agar qo‘shgan bo‘lsangiz – surat;</li>
+    <li>email, Telegram va hh.uz chati orqali yozishmalar, ilovalar bilan birga;</li>
+    <li>rekruter qaydlari, tanlash bosqichi, rad etish sababi, test va suhbat natijalari;</li>
+    <li>suhbatning ovozli yozuvi, uning matni va qisqa xulosasi – faqat suhbat boshida yozib olishga rozilik bergan bo‘lsangiz;</li>
+    <li>bot orqali ariza topshirgan bo‘lsangiz – Telegram foydalanuvchi nomi va identifikatori.</li>
+  </ul>
+  <p><b>Mijozlar va ularning vakillari:</b> ism, lavozim, telefon, email, kompaniya nomi, murojaat matni, muzokaralar va shartnomalar tarixi.</p>
+  <p><b>Sayt tashrifchilari:</b> texnik ma’lumotlar (sahifa, til, sana va vaqt, qurilma va brauzer turi, o‘tish manbasi) hamda analitika xizmatlari ma’lumotlari – 9-bo‘limga qarang.</p>
+  <p>Biz sog‘liq, din, siyosiy qarashlar va boshqa maxsus toifadagi ma’lumotlarni so‘ramaymiz. Agar ularni rezyumeda o‘zingiz ko‘rsatgan bo‘lsangiz, baholashda ulardan foydalanmaymiz.</p>
+
+  <h2>3. Ma’lumotlarni qayerdan olamiz</h2>
+  <ul>
+    <li>sizdan: saytda, vakansiya sahifasida, Telegram-bot orqali ariza, xat yoki xabar;</li>
+    <li>ish qidirish saytlaridan (hh.uz, LinkedIn va boshqalar): vakansiyamizga arizangiz yoki ish beruvchilar uchun e’lon qilgan rezyumeingiz;</li>
+    <li>sizni tavsiya qilgan odamlardan.</li>
+  </ul>
+  <p>Agar rezyumeingizni o‘zimiz topgan bo‘lsak, birinchi aloqada bu haqda aytamiz. Ma’lumotlarni istalgan vaqtda o‘chirib tashlash mumkin (8-bo‘lim).</p>
+
+  <h2>4. Ma’lumotlarni nima uchun qayta ishlaymiz</h2>
+  <ul>
+    <li>sizga mos vakansiyalarni tanlash, siz bilan bog‘lanish, suhbat va testlar o‘tkazish;</li>
+    <li>nomzodligingizni mijoz ish beruvchiga taqdim etish;</li>
+    <li>taklif olsangiz, ishga qabul qilishni rasmiylashtirish;</li>
+    <li>kompaniya so‘rovini ko‘rib chiqish va mijoz bilan shartnomani bajarish;</li>
+    <li>saytni yaxshilash va tashrifchilar qayerdan kelishini tushunish;</li>
+    <li>qonun talablarini bajarish.</li>
   </ul>
 
-  <h2>3. Qayta ishlash maqsadlari</h2>
+  <h2>5. Huquqiy asoslar</h2>
   <ul>
-    <li>nomzodlarni ko‘rib chiqish va ishga joylashish masalalari bo‘yicha bog‘lanish;</li>
-    <li>xizmatlar bo‘yicha so‘rovlarni qayta ishlash va potensial mijozlar bilan muloqot;</li>
-    <li>ichki tanlash (ATS) va mijozlar bilan munosabatlarni boshqarish (CRM) tizimlarini yuritish.</li>
+    <li><b>Rozilik.</b> Ariza yoki so‘rov yuborganda siz ushbu siyosat bo‘yicha ma’lumotlarni qayta ishlashga roziligingizni belgilaysiz. Biz rozilik sanasini va siz rozi bo‘lgan matnni saqlaymiz.</li>
+    <li><b>Alohida rozilik</b> – suhbatni yozib olish va ommaviy kadrlar zaxirasida shaxsni aniqlab bo‘lmaydigan anketani e’lon qilish uchun.</li>
+    <li><b>Shartnoma</b> – ma’lumotlar mijoz bilan shartnomani bajarish yoki sizni ishga qabul qilishni rasmiylashtirish uchun kerak bo‘lganda.</li>
+    <li><b>Qonun talablari</b> – masalan, soliq va mehnat qonunchiligi bo‘yicha hujjatlarni saqlash.</li>
   </ul>
+  <p>Yevropa Ittifoqidagi nomzodlar uchun bu mos ravishda GDPR 6-moddasi 1-qismining (a), (b) va (c) bandlari.</p>
 
-  <h2>4. Huquqiy asos</h2>
-  <p>Qayta ishlash saytdagi shaklda tegishli belgini qo‘yish orqali ifodalangan subyekt roziligi asosida, shuningdek O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan hollarda amalga oshiriladi.</p>
-
-  <h2>5. Uzatish va saqlash</h2>
-  <p>Ma’lumotlar operator xodimlarni tanlash va so‘rovlarni boshqarish uchun foydalanadigan himoyalangan xizmatlarda joylashtiriladi va qayta ishlanadi. Ma’lumotlarga faqat operatorning vakolatli xodimlari kirish huquqiga ega. Rezyumelar himoyalangan omborda saqlanadi va ochiq e’lon qilinmaydi.</p>
-  <p>Saytdagi ommaviy kadrlar zaxirasida faqat shaxsni aniqlab bo‘lmaydigan ma’lumotlar (yo‘nalish, soha, shahar, yosh, tajriba, tavsif) va faqat subyektning e’lon qilishga alohida roziligi bilan joylashtiriladi. F.I.Sh., kontaktlar va boshqa identifikatsiya qiluvchi ma’lumotlar ommaviy qismda ko‘rsatilmaydi.</p>
-  <p>Ma’lumotlar qayta ishlash maqsadlari uchun zarur bo‘lgan muddat davomida yoki subyekt roziligini qaytarib olgunga qadar saqlanadi.</p>
-
-  <h2>6. Subyektning huquqlari</h2>
+  <h2>6. Sun’iy intellekt</h2>
+  <p>Ko‘p sonli arizalar bilan tezroq ishlash uchun sun’iy intellekt xizmatlaridan foydalanamiz:</p>
   <ul>
-    <li>o‘z ma’lumotlarini qayta ishlash haqida ma’lumot olish;</li>
-    <li>ma’lumotlarni aniqlashtirish, bloklash yoki o‘chirishni talab qilish;</li>
-    <li>istalgan vaqtda qayta ishlashga roziligini qaytarib olish.</li>
+    <li>rezyumedan ma’lumotlarni (tajriba, ko‘nikmalar, kontaktlar) nomzod kartasiga ajratib olish;</li>
+    <li>rezyumening vakansiya talablariga mosligini dastlabki baholash;</li>
+    <li>suhbat yozuvini matnga aylantirish va rekruter uchun qisqa xulosa.</li>
   </ul>
+  <p>Taklif qilish, rad etish yoki nomzodni mijozga taqdim etish to‘g‘risidagi qarorni har doim rekruter qabul qiladi. Siz uchun huquqiy yoki shunga o‘xshash muhim oqibatlarga olib keladigan to‘liq avtomatik qarorlar qabul qilmaymiz.</p>
+
+  <h2>7. Ma’lumotlarni kimga uzatamiz</h2>
+  <p><b>Mijoz ish beruvchilarga</b> – sizni muayyan vakansiyaga taqdim etganimizda rezyume va nomzod haqidagi xulosalarimiz. Mijoz ma’lumotlarni faqat ishga olish to‘g‘risida qaror qabul qilish uchun oladi.</p>
+  <p><b>Guruh kompaniyasiga</b> – agar mijoz bilan shartnoma yoki mehnat shartnomangiz u orqali tuzilsa, «STAFFLY» MChJga.</p>
+  <p><b>Ma’lumotlarni bizning topshirig‘imiz bo‘yicha qayta ishlaydigan xizmatlarga:</b></p>
+  <table>
+    <tr><th>Xizmat</th><th>Nima uchun</th><th>Ma’lumotlar qayerda saqlanadi</th></tr>
+    <tr><td>Supabase</td><td>tanlash tizimi ma’lumotlar bazasi, rezyume fayllari</td><td>Singapur</td></tr>
+    <tr><td>Vercel</td><td>sayt va ariza sahifalarini joylashtirish</td><td>AQSh</td></tr>
+    <tr><td>Google (Gemini, Workspace, Analytics)</td><td>rezyumeni tahlil qilish, pochta, sayt analitikasi</td><td>AQSh va boshqa davlatlar</td></tr>
+    <tr><td>Groq, Cloudflare</td><td>suhbat matni va xulosalari, shakllarni botlardan himoya qilish</td><td>AQSh va boshqa davlatlar</td></tr>
+    <tr><td>Telegram</td><td>ariza boti va yozishmalar</td><td>Telegram qoidalari bo‘yicha</td></tr>
+    <tr><td>hh.uz</td><td>vakansiyalarni e’lon qilish, arizalar, chat</td><td>hh.uz qoidalari bo‘yicha</td></tr>
+    <tr><td>Yandex Metrika</td><td>sayt analitikasi</td><td>Rossiya</td></tr>
+  </table>
+  <p>Shu sababli ma’lumotlar O‘zbekistondan tashqariga (Yevropa Ittifoqi aholisi uchun – Yevropa Ittifoqidan tashqariga) uzatiladi. Biz uzatish va saqlashda ma’lumotlarni himoya qiladigan xizmatlarni tanlaymiz va ularga faqat vazifasi uchun kerak bo‘lgan narsaga kirish huquqini beramiz. Davlat organlariga ma’lumotlar faqat qonunda nazarda tutilgan asoslarda beriladi.</p>
+  <p>Biz shaxsiy ma’lumotlarni sotmaymiz va uchinchi shaxslar reklamasi uchun ishlatmaymiz.</p>
+
+  <h2>8. Ma’lumotlarni qancha saqlaymiz</h2>
+  <table>
+    <tr><th>Ma’lumotlar</th><th>Muddat</th></tr>
+    <tr><td>Tanlash jarayonidagi nomzod</td><td>tanlash tugaguniga qadar</td></tr>
+    <tr><td>Rad etilgan yoki o‘zi voz kechgan nomzod</td><td>oxirgi faollikdan keyin 12 oy, so‘ngra karta, yozishmalar va fayllar avtomatik o‘chiriladi</td></tr>
+    <tr><td>Ommaviy kadrlar zaxirasidagi anketa</td><td>e’lon qilishga rozilik qaytarib olinguniga qadar</td></tr>
+    <tr><td>Ishga qabul qilingan nomzod</td><td>mijoz bilan shartnoma uchun kerak bo‘lguncha va qonun talablariga ko‘ra</td></tr>
+    <tr><td>Suhbatning ovozli yozuvi</td><td>30 kun; matn va xulosa nomzod kartasi bilan birga saqlanadi</td></tr>
+    <tr><td>Mijozlar so‘rovlari va kontaktlari</td><td>muzokaralar yoki shartnoma davomida, keyin qonun talablariga ko‘ra</td></tr>
+    <tr><td>Sayt analitikasi ma’lumotlari</td><td>Google Analytics va Yandex Metrika sozlamalariga ko‘ra</td></tr>
+  </table>
+  <p>Agar qonun saqlashni talab qilmasa, so‘rovingiz bo‘yicha ma’lumotlarni ertaroq o‘chiramiz.</p>
+
+  <h2>9. Cookies va sayt analitikasi</h2>
+  <p>Saytda Google Analytics 4 va Yandex Metrika ishlaydi. Ular tashriflarni hisoblash, tashrifchi qayerdan kelganini va sahifalardan qanday foydalanilishini ko‘rish uchun cookies va shunga o‘xshash texnologiyalardan foydalanadi. Yandex Metrikada Vebvizor yoqilgan: u sahifadagi bosishlar, aylantirish va kursor harakatini yozib oladi. Reklama kampaniyalari belgilari (utm) so‘rov qayerdan kelganini bilish uchun tashrif oxirigacha brauzerda saqlanadi.</p>
+  <p>Ariza sahifalarida Cloudflare Turnstile ishlaydi – shaklni inson yuborayotganini tekshirish.</p>
+  <p>Cookies’ni brauzer sozlamalarida o‘chirib qo‘yish yoki o‘chirish mumkin; Google va Yandex ham analitikadan voz kechish vositalarini taklif qiladi. Bunda sayt ishlashda davom etadi.</p>
+
+  <h2>10. Sizning huquqlaringiz</h2>
+  <ul>
+    <li>ma’lumotlaringizni qayta ishlayotganimizni bilish va ularning nusxasini olish;</li>
+    <li>noto‘g‘ri ma’lumotlarni tuzatish;</li>
+    <li>ma’lumotlarni o‘chirish yoki ularni qayta ishlashni cheklash;</li>
+    <li>istalgan vaqtda rozilikni qaytarib olish – bu qaytarib olishdan oldingi qayta ishlashni noqonuniy qilmaydi;</li>
+    <li>qayta ishlashga e’tiroz bildirish;</li>
+    <li>shaxsga doir ma’lumotlar sohasidagi vakolatli davlat organiga shikoyat qilish.</li>
+  </ul>
+  <p><b>Agar siz Yevropa Ittifoqida bo‘lsangiz</b>, GDPR bo‘yicha ma’lumotlaringizni mashinada o‘qiladigan shaklda olish va boshqa operatorga uzatish, shuningdek o‘z davlatingizning ma’lumotlarni himoya qilish bo‘yicha nazorat organiga shikoyat qilish huquqiga ham egasiz. Ma’lumotlaringizni Yevropa Ittifoqidan tashqariga uzatish 7-bo‘limda yozilgan.</p>
   <div class="card">
-    <p><b>Rozilikni qaytarib olish va murojaatlar:</b> so‘rovni <a href="mailto:anna.d@human-capital.org">anna.d@human-capital.org</a> manziliga yoki Toshkent sh., Farg‘ona yo‘li, 94 manziliga yuboring. Murojaatni qonunchilikda belgilangan muddatlarda ko‘rib chiqamiz.</p>
+    <p><b>Qanday murojaat qilish mumkin:</b> <a href="mailto:recruiting@human-capital.org">recruiting@human-capital.org</a> manziliga yoki Toshkent sh., Mirobod tumani, Farg‘ona yo‘li ko‘chasi, 94 manziliga yozing. Ma’lumotlaringizni topishimiz uchun ariza topshirgan ismingiz va telefon yoki emailingizni ko‘rsating. Qonunchilikda belgilangan muddatlarda va 30 kundan kechiktirmay javob beramiz.</p>
   </div>
 
-  <h2>7. Siyosatga o‘zgartirishlar</h2>
-  <p>Operator ushbu Siyosatga o‘zgartirishlar kiritishga haqli. Amaldagi tahrir ushbu sahifada joylashtiriladi.</p>
+  <h2>11. Ma’lumotlarni qanday himoya qilamiz</h2>
+  <ul>
+    <li>tanlash tizimiga faqat ish uchun kerak bo‘lgan xodimlar shaxsiy hisob orqali kiradi;</li>
+    <li>sayt va tanlash tizimi bilan ulanish shifrlangan (HTTPS);</li>
+    <li>rezyumelar yopiq omborda saqlanadi, fayllarga havolalar bir necha daqiqa amal qiladi;</li>
+    <li>nomzodlar ma’lumotlari bilan amallar jurnalga yoziladi;</li>
+    <li>ommaviy kadrlar zaxirasida F.I.Sh., kontaktlar va shaxsni aniqlash mumkin bo‘lgan boshqa ma’lumotlar yo‘q.</li>
+  </ul>
+
+  <h2>12. Siyosatga o‘zgartirishlar</h2>
+  <p>Jarayonlarimiz yoki qonunchilik o‘zgarganda siyosatni yangilaymiz. Amaldagi tahrir har doim ushbu sahifada, sanasi hujjat boshida. Agar o‘zgarishlar muhim bo‘lsa, keyingi arizada rozilikni qaytadan so‘raymiz.</p>
 
   <footer>© 2026 Human and Capital. Barcha huquqlar himoyalangan.</footer>
 </div>
