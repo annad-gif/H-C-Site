@@ -49,6 +49,7 @@
   th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--grey-100);color:var(--grey-700)}
   th{font-weight:600;color:var(--black);background:var(--grey-50)}
   p b,li b{color:var(--black)}
+  .ck-btn{font:600 14px Inter,system-ui,sans-serif;color:var(--mustard-dim);background:none;border:1px solid var(--mustard);border-radius:8px;padding:4px 12px;cursor:pointer}
   @media (max-width:600px){table{font-size:13px}th,td{padding:8px 6px}}
 </style>
 </head>
@@ -146,10 +147,11 @@
   </table>
   <p>По вашему запросу мы удаляем данные раньше, если их хранения не требует закон.</p>
 
-  <h2>9. Cookies и аналитика сайта</h2>
+  <h2 id="cookies">9. Cookies и аналитика сайта</h2>
   <p>На сайте работают Google Analytics 4 и Яндекс Метрика. Они используют cookies и похожие технологии, чтобы считать посещения, понимать, откуда пришёл посетитель, и видеть, как используются страницы. В Яндекс Метрике включён Вебвизор: он записывает клики, прокрутку и движение курсора на странице. Метки рекламных кампаний (utm) сохраняются в браузере до конца визита, чтобы понять, откуда пришла заявка.</p>
   <p>На страницах откликов работает Cloudflare Turnstile – проверка, что форму отправляет человек.</p>
-  <p>Cookies можно отключить или удалить в настройках браузера; Google и Яндекс также предлагают инструменты отказа от аналитики. Сайт при этом продолжит работать.</p>
+  <p>Посетителям из ЕС, Европейской экономической зоны, Великобритании и Швейцарии сайт показывает запрос согласия: до нажатия «Принять» счётчики аналитики не загружаются. Ваш выбор сохраняется в браузере и действует для всех следующих визитов.</p>
+  <p>Изменить выбор можно здесь: <button type="button" class="ck-btn" onclick="window.hcCookieSettings&&window.hcCookieSettings()">Настройки cookies</button>. Cookies также можно удалить в настройках браузера. Сайт работает и без аналитики.</p>
 
   <h2>10. Ваши права</h2>
   <ul>
