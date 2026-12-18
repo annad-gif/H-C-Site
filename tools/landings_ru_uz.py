@@ -8,7 +8,7 @@ def pages(SITE, A, EOR_ALT, HRS_ALT):
     out.append(dict(
         file="employer-of-record.html", shell="consulting.html", lang="ru", locale="ru_RU", alt=EOR_ALT,
         home=("Главная", SITE + "/"), parent=("HR-услуги в Узбекистане", SITE + "/hr-services.html"),
-        title="Employer of Record и расчёт зарплаты в Узбекистане – найм без юрлица | Human and Capital",
+        title="Employer of Record в Узбекистане: найм без юрлица и payroll",
         short="Employer of Record в Узбекистане – Human and Capital",
         desc="Employer of Record (EOR) и расчёт зарплаты (payroll) в Узбекистане для иностранных компаний: найм сотрудников без открытия юрлица. Подбор, оформление по трудовому законодательству, ежемесячный payroll, налоги и отчётность – один партнёр в Ташкенте.",
         service="Employer of Record (EOR) и расчёт зарплаты в Узбекистане",
@@ -103,7 +103,7 @@ def pages(SITE, A, EOR_ALT, HRS_ALT):
     out.append(dict(
         file="employer-of-record-uz.html", shell="consulting-uz.html", lang="uz", locale="uz_UZ", alt=EOR_ALT,
         home=("Bosh sahifa", SITE + "/index-uz.html"), parent=("O‘zbekistonda HR xizmatlari", SITE + "/hr-services-uz.html"),
-        title="O‘zbekistonda Employer of Record va ish haqi hisobi – yuridik shaxssiz xodim yollash | Human and Capital",
+        title="O‘zbekistonda Employer of Record: yuridik shaxssiz yollash",
         short="O‘zbekistonda Employer of Record – Human and Capital",
         desc="Xorijiy kompaniyalar uchun O‘zbekistonda Employer of Record (EOR) va ish haqi hisobi (payroll): yuridik shaxs ochmasdan xodim yollash. Tanlash, mehnat qonunchiligi bo‘yicha rasmiylashtirish, oylik payroll, soliqlar va hisobotlar – Toshkentdagi bitta hamkor.",
         service="O‘zbekistonda Employer of Record (EOR) va ish haqi hisobi",
@@ -198,7 +198,7 @@ def pages(SITE, A, EOR_ALT, HRS_ALT):
     out.append(dict(
         file="hr-services.html", shell="consulting.html", lang="ru", locale="ru_RU", alt=HRS_ALT,
         home=("Главная", SITE + "/"), parent=("Услуги", SITE + "/#services"),
-        title="HR-услуги в Узбекистане – подбор персонала, аутстаффинг, HR-консалтинг | Human and Capital",
+        title="HR-услуги в Узбекистане: подбор, аутстаффинг, консалтинг",
         short="HR-услуги в Узбекистане – Human and Capital",
         desc="HR-услуги в Узбекистане для местных и международных компаний: подбор персонала и executive search, аутстаффинг с оформлением и расчётом зарплаты, HR-консалтинг и HR-аудит. Команда в Ташкенте, 500+ закрытых позиций.",
         service="HR-услуги в Узбекистане",
@@ -274,7 +274,7 @@ def pages(SITE, A, EOR_ALT, HRS_ALT):
     out.append(dict(
         file="hr-services-uz.html", shell="consulting-uz.html", lang="uz", locale="uz_UZ", alt=HRS_ALT,
         home=("Bosh sahifa", SITE + "/index-uz.html"), parent=("Xizmatlar", SITE + "/index-uz.html#services"),
-        title="O‘zbekistonda HR xizmatlari – xodimlarni tanlash, autstaffing, HR-konsalting | Human and Capital",
+        title="O‘zbekistonda HR xizmatlari: tanlash, autstaffing, konsalting",
         short="O‘zbekistonda HR xizmatlari – Human and Capital",
         desc="Mahalliy va xalqaro kompaniyalar uchun O‘zbekistonda HR xizmatlari: xodimlarni tanlash va executive search, rasmiylashtirish va ish haqi hisobi bilan autstaffing, HR-konsalting va HR-audit. Toshkentdagi jamoa, 500+ yopilgan lavozim.",
         service="O‘zbekistonda HR xizmatlari",

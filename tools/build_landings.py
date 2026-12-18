@@ -22,7 +22,7 @@ PAGES = []
 PAGES.append(dict(
     file="executive-search.html", shell="consulting.html", lang="ru", locale="ru_RU", alt=ES_ALT,
     home=("Главная", SITE + "/"), parent=("Подбор персонала", SITE + "/recruitment.html"),
-    title="Executive search в Ташкенте – подбор топ-менеджеров и руководителей | Human and Capital",
+    title="Executive search в Ташкенте: подбор топ-менеджеров",
     short="Executive search в Ташкенте – Human and Capital",
     desc="Executive search и хедхантинг в Ташкенте: прямой поиск топ-менеджеров, руководителей и редких специалистов по всему Узбекистану. Конфиденциально, с гарантией замены.",
     service="Executive search – подбор топ-менеджеров в Узбекистане",
@@ -164,7 +164,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     file="executive-search-uz.html", shell="consulting-uz.html", lang="uz", locale="uz_UZ", alt=ES_ALT,
     home=("Bosh sahifa", SITE + "/index-uz.html"), parent=("Xodimlarni tanlash", SITE + "/recruitment-uz.html"),
-    title="Executive search Toshkentda – top-menejerlar va rahbarlarni tanlash | Human and Capital",
+    title="Executive search Toshkentda: top-menejerlarni tanlash",
     short="Executive search Toshkentda – Human and Capital",
     desc="Toshkentda executive search va hedhanting: butun O‘zbekiston bo‘ylab top-menejerlar, rahbarlar va noyob mutaxassislarni to‘g‘ridan-to‘g‘ri qidirish. Maxfiy, almashtirish kafolati bilan.",
     service="Executive search – O‘zbekistonda top-menejerlarni tanlash",

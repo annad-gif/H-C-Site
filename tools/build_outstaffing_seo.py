@@ -71,7 +71,7 @@ L = {}
 
 L["ru"] = dict(
     file="outstaffing.html", url="https://humancapital.uz/outstaffing.html", home="https://humancapital.uz/", home_name="Главная",
-    title="Аутстаффинг персонала в Узбекистане – аутстаффинговая компания Human and Capital",
+    title="Аутстаффинг персонала в Узбекистане – Human and Capital",
     desc="Услуги аутстаффинга в Узбекистане: оформление сотрудников, расчёт зарплаты и отчётность, подбор и сопровождение. Команды для BPO и международных компаний.",
     h1="Аутстаффинг персонала в Узбекистане",
     service_name="Аутстаффинг персонала в Узбекистане",
@@ -185,7 +185,7 @@ L["en"] = dict(
 
 L["uz"] = dict(
     file="outstaffing-uz.html", url="https://humancapital.uz/outstaffing-uz.html", home="https://humancapital.uz/index-uz.html", home_name="Bosh sahifa",
-    title="O‘zbekistonda xodimlar autstaffingi – autstaffing kompaniyasi Human and Capital",
+    title="O‘zbekistonda xodimlar autstaffingi – Human and Capital",
     desc="O‘zbekistonda autstaffing xizmatlari: xodimlarni qonuniy rasmiylashtirish, ish haqini hisoblash va hisobotlar, tanlash va kuzatib borish. BPO va xalqaro kompaniyalar uchun jamoalar.",
     h1="O‘zbekistonda xodimlar autstaffingi",
     service_name="O‘zbekistonda autstaffing xizmatlari",

@@ -68,7 +68,7 @@ LI = {"ru": 0, "en": 1, "uz": 2}
 
 T = {
     "ru": dict(
-        title="Зарплаты в Узбекистане: калькулятор для IT, продаж и финансов – Human and Capital",
+        title="Калькулятор зарплат в Узбекистане: IT, продажи, финансы",
         desc="Сколько просят специалисты IT, продаж и финансов в Узбекистане: медиана, вилка и верхние 10% зарплатных ожиданий по направлению и опыту. Обновляется перед выходом новых обзоров.",
         back="Аналитика", eyebrow="Инструмент · данные по резюме и вакансиям",
         h1="Сколько просят специалисты в Узбекистане: IT, продажи, финансы",
@@ -148,7 +148,7 @@ T = {
         crm="Калькулятор зарплат",
         uzs="UZS {v}m", locale="en-GB"),
     "uz": dict(
-        title="O‘zbekistonda maoshlar: IT, savdo va moliya uchun kalkulyator – Human and Capital",
+        title="O‘zbekistonda maosh kalkulyatori: IT, savdo, moliya",
         desc="O‘zbekistonda IT, savdo va moliya mutaxassislari qancha maosh so‘raydi: yo‘nalish va tajriba bo‘yicha mediana, oraliq va eng yuqori 10%. Yangi sharhlar oldidan yangilanadi.",
         back="Tahlil", eyebrow="Vosita · rezyume va vakansiyalar asosida",
         h1="O‘zbekistonda mutaxassislar qancha so‘raydi: IT, savdo, moliya",

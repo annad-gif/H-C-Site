@@ -33,7 +33,7 @@ L = {}
 
 L["ru"] = dict(
     file="recruitment.html", url="https://humancapital.uz/recruitment.html", home="https://humancapital.uz/", home_name="Главная",
-    title="Подбор персонала в Ташкенте – рекрутинговое агентство Human and Capital",
+    title="Подбор персонала в Ташкенте – рекрутинговое агентство",
     desc="Рекрутинговое агентство в Ташкенте: подбор специалистов и руководителей, executive search, IT-рекрутинг и массовый подбор. Гарантия замены, бесплатный пробный день кандидата.",
     h1="Подбор персонала в Ташкенте",
     service_name="Подбор персонала в Ташкенте и Узбекистане",
@@ -129,7 +129,7 @@ L["en"] = dict(
 
 L["uz"] = dict(
     file="recruitment-uz.html", url="https://humancapital.uz/recruitment-uz.html", home="https://humancapital.uz/index-uz.html", home_name="Bosh sahifa",
-    title="Toshkentda xodimlarni tanlash – Human and Capital rekruting agentligi",
+    title="Toshkentda xodimlarni tanlash – rekruting agentligi",
     desc="Toshkentdagi rekruting agentligi: mutaxassis va rahbarlarni tanlash, executive search, IT-rekrutment va ommaviy tanlov. Almashtirish kafolati, nomzodning bepul sinov kuni.",
     h1="Toshkentda xodimlarni tanlash",
     service_name="Toshkent va O‘zbekistonda xodimlarni tanlash",
